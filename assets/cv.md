@@ -179,16 +179,22 @@ Proposed a vulnerability analysis methodology targeting Epic Games’ Unreal Eng
     </period>
 </entry>
 
-<a href="https://crbug.com/536512612">`CVE-2026-19165`</a> 
-<a href="https://crbug.com/536676756">`CVE-2026-19558`</a>
-<a href="https://crbug.com/538798091">`538798091`</a>
-<a href="https://crbug.com/548611433">`CVE-2026-95344`</a>
-<a href="https://crbug.com/557523002">`CVE-2026-95286`</a>
-<a href="https://crbug.com/552870313">`552870313`</a>
+<a href="https://crbug.com/536512612">`CVE-2026-19165`</a>
+<a href="https://crbug.com/536676756">`CVE-2026-19558`</a> 
+<a href="https://crbug.com/538798091">`538798091`</a>  
+Extension UAF due to reentrancy
+
+<a href="https://crbug.com/553309390">`CVE-2026-121170`</a>
+<a href="https://crbug.com/548611433">`CVE-2026-95344`</a>  
+Extensions isolation bypass
+
+<a href="https://crbug.com/557523002">`CVE-2026-95286`</a>  
+Type confusion due to an implementation discrepancy with ECMAScript
+
+<!-- <a href="https://crbug.com/552870313">`552870313`</a>
 <a href="https://crbug.com/553253397">`553253397`</a>
-<a href="https://crbug.com/553309390">`553309390`</a>
 <a href="https://crbug.com/576225189">`576225189`</a>
-<a href="https://crbug.com/576943246">`576943246`</a>
+<a href="https://crbug.com/576943246">`576943246`</a> -->
 
 <entry>
     <h2>CompactX</h2>
