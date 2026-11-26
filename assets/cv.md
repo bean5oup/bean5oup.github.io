@@ -41,6 +41,19 @@ Bachelor of Science in Department of Computer Engineering, GPA 3.5/4.5
 <h1>EXPERIENCES</h1>
 
 <entry>
+    <h2>Decipher 17th</h2>
+    <period>
+        <from>
+            <span>Sep</span>
+            <span>2026</span>
+        </from> 
+        <dash>-</dash>
+    </period>
+</entry>
+
+Blockchain Research Group of SNU
+
+<entry>
     <h2><a href="https://upside.center/">Upside Academy 2nd</a></h2>
     <period>
         <from>
@@ -76,7 +89,7 @@ CTF Team, actively participated in a wide range of Web2 and Web3 CTFs, with
 a focus on vulnerability research and exploit techniques
 
 <entry>
-    <h2>Defense Integrated Data Center</h2>
+    <h2>DIDC</h2>
     <period>
         <from>
             <span>Jul</span>
@@ -107,12 +120,12 @@ Served in the Republic of Korea Army
     </period>
 </entry>
 
-A national cybersecurity program led by KITR
+A national cybersecurity program led by KITRI
 
 <h1>PROJECTS</h1>
 
 <entry>
-    <h2><a href="https://aacross.gitbook.io/docs">Account and Chain Abstraction Audit & Threat Modeling</a></h2>
+    <h2><a href="https://www.youtube.com/watch?v=gPG7l7mDlIk">Account and Chain Abstraction Audit & Threat Modeling</a> - <a href="https://aacross.gitbook.io/docs">Docs</a></h2>
     <period>
         <from>
             <span>Apr</span>
@@ -184,17 +197,23 @@ Proposed a vulnerability analysis methodology targeting Epic Games’ Unreal Eng
 <a href="https://crbug.com/538798091">`538798091`</a>  
 Extension UAF due to reentrancy
 
-<a href="https://crbug.com/553309390">`CVE-2026-121170`</a>
-<a href="https://crbug.com/548611433">`CVE-2026-95344`</a>  
+<a href="https://crbug.com/576943246">`CVE-2026-126866`</a>  
+Extension RCE due to unintentional component extension API exposure
+
+<div style="width: 90%; margin-bottom: 10px;">
+<a href="https://crbug.com/548611433"><code class="language-plaintext highlighter-rouge">CVE-2026-95344</code></a>
+<a href="https://crbug.com/553309390"><code class="language-plaintext highlighter-rouge">CVE-2026-121170</code></a>
+<a href="https://crbug.com/552870313"><code class="language-plaintext highlighter-rouge">552870313</code></a>
+<a href="https://crbug.com/553253397"><code class="language-plaintext highlighter-rouge">553253397</code></a>
+<a href="https://crbug.com/576225189"><code class="language-plaintext highlighter-rouge">CVE-2026-131097</code></a>
+<a href="https://crbug.com/584758944"><code class="language-plaintext highlighter-rouge">584758944</code></a><br>
 Extensions isolation bypass
+</div>
 
-<a href="https://crbug.com/557523002">`CVE-2026-95286`</a>  
-Type confusion due to an implementation discrepancy with ECMAScript
-
-<!-- <a href="https://crbug.com/552870313">`552870313`</a>
-<a href="https://crbug.com/553253397">`553253397`</a>
-<a href="https://crbug.com/576225189">`576225189`</a>
-<a href="https://crbug.com/576943246">`576943246`</a> -->
+<div style="width: 90%; margin-bottom: 10px;">
+<a href="https://crbug.com/557523002"><code class="language-plaintext highlighter-rouge">CVE-2026-95286</code></a><br>
+Type confusion due to an implementation discrepancy with ECMAScript - v8CTF(03ef51a82af9)
+</div>
 
 <entry>
     <h2>CompactX</h2>
@@ -211,7 +230,8 @@ Type confusion due to an implementation discrepancy with ECMAScript
     </period>
 </entry>
 
-A PoC of The Compact by Uniswap
+Double Allocation By Overloading Indexer  
+Double Allocation in OnChainAllocator due to The Compact Reentrancy
 
 <h1>AWARDS</h1>
 
