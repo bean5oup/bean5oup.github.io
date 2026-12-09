@@ -67,3 +67,8 @@ highlighter: rouge
 #   - vendor/ruby/
 
 permalink: /:categories/:title
+
+collections:
+  translations:
+    output: true
+    permalink: /:categories/ko/:title

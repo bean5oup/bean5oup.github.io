@@ -206,7 +206,7 @@ Extension RCE due to unintentional component extension API exposure
 <a href="https://crbug.com/552870313"><code class="language-plaintext highlighter-rouge">552870313</code></a>
 <a href="https://crbug.com/553253397"><code class="language-plaintext highlighter-rouge">553253397</code></a>
 <a href="https://crbug.com/576225189"><code class="language-plaintext highlighter-rouge">CVE-2026-131097</code></a>
-<a href="https://crbug.com/584758944"><code class="language-plaintext highlighter-rouge">584758944</code></a><br>
+<a href="https://crbug.com/584758944"><code class="language-plaintext highlighter-rouge">CVE-2026-141756</code></a><br>
 Extensions isolation bypass
 </div>
 

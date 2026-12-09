@@ -1,3 +1,24 @@
+{% assign alternate = nil %}
+
+{% if page.collection == 'posts' %}
+  {% assign alternate_path = page.path
+    | replace_first: '_posts/', '_translations/' %}
+  {% assign alternate = site.translations
+    | where: 'path', alternate_path
+    | first %}
+  {% assign alternate_label = 'KR' %}
+  {% assign alternate_lang = 'ko' %}
+
+{% elsif page.collection == 'translations' %}
+  {% assign alternate_path = page.path
+    | replace_first: '_translations/', '_posts/' %}
+  {% assign alternate = site.posts
+    | where: 'path', alternate_path
+    | first %}
+  {% assign alternate_label = 'EN' %}
+  {% assign alternate_lang = 'en' %}
+{% endif %}
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -45,6 +66,9 @@
 			</nav>
 		</div>
 		<div class="cv">
+			{% if alternate %}
+			<a href="{{ alternate.url | relative_url }}" hreflang="{{ alternate_lang }}">{{ alternate_label }}</a>
+			{% endif %}
 			<a href='/cv'>CV</a>
 		</div>
 	</header>

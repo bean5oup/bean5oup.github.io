@@ -2338,6 +2338,7 @@ section.container {
         /* margin: -29px 20px 0px; */
 		margin-left: 20px !important;
 		margin-right: 20px !important;
+		width: auto !important;
     }
 	period {
 		flex-direction: column;
@@ -2767,6 +2768,12 @@ sidenote code {
 }
 @media (max-width: 1340px) {
 	sidenote {
+		margin-right: -225px;
+		width: 210px;
+	}
+}
+@media (max-width: 1277px) {
+	sidenote {
 		display: block;
 		margin: 10px 0;
 		line-height: 1.5em;
@@ -2806,6 +2813,7 @@ sidenote code {
     line-height: 40px;
 	transition: background-size 0.5s;
 	background: linear-gradient(currentColor 0 0) bottom left / var(--underline-width, 0%) 2px no-repeat;
+	margin-left: 10px;
 }
 
 #header .cv a:hover {
